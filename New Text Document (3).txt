@@ -1,0 +1,36 @@
+
+<!-- LIÊN HỆ -->
+<section class="about" id="contact">
+    <h2>Liên hệ với tôi</h2>
+    <p>Nếu bạn muốn kết nối hoặc trò chuyện, hãy liên hệ với tôi nhé!</p>
+
+    <div style="margin-top: 25px; display: flex;
+                justify-content: center; gap: 15px;
+                flex-wrap: wrap;">
+
+        <a href="https://zalo.me/0373789912"
+           target="_blank"
+           style="background:#0068ff; color:white;
+                  padding:12px 25px; border-radius:8px;
+                  text-decoration:none;">
+            Chat Zalo
+        </a>
+
+        <a href="https://www.facebook.com/search/top?q=Long%20Than%20Le"
+           target="_blank"
+           style="background:#1877f2; color:white;
+                  padding:12px 25px; border-radius:8px;
+                  text-decoration:none;">
+            Messenger
+        </a>
+
+    </div>
+
+    <p style="margin-top:20px;">
+        Zalo: 0373789912
+    </p>
+
+    <p>
+        Messenger: Long Than Le
+    </p>
+</section>
